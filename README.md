@@ -1,7 +1,7 @@
 # How Have Host Nations Performed at the Women's World Cup?
 *What could that mean for Brazil in 2027?*
 
-📓 **[View the full notebook (Python + SQL)](Womens_World_Cup_Hosts.ipynb)**
+📓 **[View the full notebook (Python + SQL)](Women_WorldCup_Hosts.ipynb)**
 
 ## Question
 This project identifies whether host nations perform better at the Women's World Cup. It analyses all nine tournaments from 1991 to 2023, comparing hosts' win rates, points per game and how far they progressed with those of other teams, and with their own results at World Cups they did not host. Also, this project explores what these patterns could mean for Brazil, the host of the 2027 Women's World Cup.
